@@ -1,0 +1,881 @@
+fileFormatVersion: 2
+guid: c04521e7ab2b948e5a7618b5101944ac
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 443848108975279090
+    second: PC _ Computer - Deltarune - Objects - Realistic Explosion-Photoroom_0
+  - first:
+      213: 3993364102134796274
+    second: PC _ Computer - Deltarune - Objects - Realistic Explosion-Photoroom_1
+  - first:
+      213: -5491454956440933405
+    second: PC _ Computer - Deltarune - Objects - Realistic Explosion-Photoroom_2
+  - first:
+      213: 7835359294993147121
+    second: PC _ Computer - Deltarune - Objects - Realistic Explosion-Photoroom_3
+  - first:
+      213: 1149163114844261681
+    second: PC _ Computer - Deltarune - Objects - Realistic Explosion-Photoroom_4
+  - first:
+      213: 4323059042659786084
+    second: PC _ Computer - Deltarune - Objects - Realistic Explosion-Photoroom_5
+  - first:
+      213: -5319539564333109768
+    second: PC _ Computer - Deltarune - Objects - Realistic Explosion-Photoroom_6
+  - first:
+      213: 5825701735073445743
+    second: PC _ Computer - Deltarune - Objects - Realistic Explosion-Photoroom_7
+  - first:
+      213: -4090320347156251523
+    second: PC _ Computer - Deltarune - Objects - Realistic Explosion-Photoroom_8
+  - first:
+      213: 8759746190747210025
+    second: PC _ Computer - Deltarune - Objects - Realistic Explosion-Photoroom_9
+  - first:
+      213: -4309606388819844381
+    second: PC _ Computer - Deltarune - Objects - Realistic Explosion-Photoroom_10
+  - first:
+      213: -3476162312530235770
+    second: PC _ Computer - Deltarune - Objects - Realistic Explosion-Photoroom_11
+  - first:
+      213: 4390183070974713314
+    second: PC _ Computer - Deltarune - Objects - Realistic Explosion-Photoroom_12
+  - first:
+      213: 7068349441732576854
+    second: PC _ Computer - Deltarune - Objects - Realistic Explosion-Photoroom_13
+  - first:
+      213: -4434275391945582475
+    second: PC _ Computer - Deltarune - Objects - Realistic Explosion-Photoroom_14
+  - first:
+      213: -8409895945446303129
+    second: PC _ Computer - Deltarune - Objects - Realistic Explosion-Photoroom_15
+  - first:
+      213: 2173940448856835848
+    second: PC _ Computer - Deltarune - Objects - Realistic Explosion-Photoroom_16
+  - first:
+      213: -5586054126496157155
+    second: PC _ Computer - Deltarune - Objects - Realistic Explosion-Photoroom_17
+  - first:
+      213: 6845734251238533068
+    second: PC _ Computer - Deltarune - Objects - Realistic Explosion-Photoroom_18
+  - first:
+      213: -4413858701066094262
+    second: PC _ Computer - Deltarune - Objects - Realistic Explosion-Photoroom_19
+  - first:
+      213: -8499724457451997699
+    second: PC _ Computer - Deltarune - Objects - Realistic Explosion-Photoroom_20
+  - first:
+      213: 3845711793315597312
+    second: PC _ Computer - Deltarune - Objects - Realistic Explosion-Photoroom_21
+  - first:
+      213: 6826522305903163259
+    second: PC _ Computer - Deltarune - Objects - Realistic Explosion-Photoroom_22
+  - first:
+      213: -7564202612518020500
+    second: PC _ Computer - Deltarune - Objects - Realistic Explosion-Photoroom_23
+  - first:
+      213: -2826369188382892070
+    second: PC _ Computer - Deltarune - Objects - Realistic Explosion-Photoroom_24
+  - first:
+      213: -2210225374843504936
+    second: PC _ Computer - Deltarune - Objects - Realistic Explosion-Photoroom_25
+  - first:
+      213: -6141991116209024068
+    second: PC _ Computer - Deltarune - Objects - Realistic Explosion-Photoroom_26
+  - first:
+      213: 2537470353028642629
+    second: PC _ Computer - Deltarune - Objects - Realistic Explosion-Photoroom_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PC _ Computer - Deltarune - Objects - Realistic Explosion-Photoroom_0
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 294
+        width: 6
+        height: 7
+      alignment: 9
+      pivot: {x: 0.5712026, y: 0.31689018}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fb43b5e08dd82600800000000000000
+      internalID: 443848108975279090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Deltarune - Objects - Realistic Explosion-Photoroom_1
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 287
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ff8a8e3e774b6730800000000000000
+      internalID: 3993364102134796274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Deltarune - Objects - Realistic Explosion-Photoroom_2
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 291
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eba745efce6ac3b0800000000000000
+      internalID: -5491454956440933405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Deltarune - Objects - Realistic Explosion-Photoroom_3
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 295
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f42f99e3c9ccbc60800000000000000
+      internalID: 7835359294993147121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_realistic_explosion_6
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 212
+        width: 60
+        height: 98
+      alignment: 9
+      pivot: {x: 0.46439564, y: 0.46512276}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13d0641b3c5a2ff00800000000000000
+      internalID: 1149163114844261681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Deltarune - Objects - Realistic Explosion-Photoroom_5
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 296
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46dd6c47b479efb30800000000000000
+      internalID: 4323059042659786084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_realistic_explosion_3
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 229
+        width: 47
+        height: 58
+      alignment: 9
+      pivot: {x: 0.5, y: 0.43370292}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fde94b43f23d26b0800000000000000
+      internalID: -5319539564333109768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_realistic_explosion_4
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 212
+        width: 68
+        height: 93
+      alignment: 9
+      pivot: {x: 0.4246032, y: 0.4540594}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f67fd66bcdc09d050800000000000000
+      internalID: 5825701735073445743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_realistic_explosion_5
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 212
+        width: 66
+        height: 96
+      alignment: 9
+      pivot: {x: 0.42879185, y: 0.4421436}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7cf232d0534c37c0800000000000000
+      internalID: -4090320347156251523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Deltarune - Objects - Realistic Explosion-Photoroom_9
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 287
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9219116dfbed09970800000000000000
+      internalID: 8759746190747210025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_realistic_explosion_1
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 240
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e2a3a892d33134c0800000000000000
+      internalID: -4309606388819844381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_realistic_explosion_2
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 233
+        width: 40
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68ee8045bc032cfc0800000000000000
+      internalID: -3476162312530235770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_realistic_explosion_7
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 113
+        width: 66
+        height: 91
+      alignment: 9
+      pivot: {x: 0.40937176, y: 0.46713492}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ed916c2e301dec30800000000000000
+      internalID: 4390183070974713314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_realistic_explosion_8
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 115
+        width: 71
+        height: 89
+      alignment: 9
+      pivot: {x: 0.42177162, y: 0.48079792}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6560dc61e52d71260800000000000000
+      internalID: 7068349441732576854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_realistic_explosion_9
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 114
+        width: 69
+        height: 91
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 578d3da560a4672c0800000000000000
+      internalID: -4434275391945582475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Deltarune - Objects - Realistic Explosion-Photoroom_15
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 193
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76adca5f13c0a4b80800000000000000
+      internalID: -8409895945446303129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_realistic_explosion_10
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 114
+        width: 68
+        height: 91
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80707f8f1536b2e10800000000000000
+      internalID: 2173940448856835848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Deltarune - Objects - Realistic Explosion-Photoroom_17
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 195
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d12771e3e595a72b0800000000000000
+      internalID: -5586054126496157155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_realistic_explosion_11
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 115
+        width: 62
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc72ccff70fe00f50800000000000000
+      internalID: 6845734251238533068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Deltarune - Objects - Realistic Explosion-Photoroom_19
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 198
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a493032a5e2deb2c0800000000000000
+      internalID: -4413858701066094262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_realistic_explosion_12
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 115
+        width: 67
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df5bfd0b3a9ea0a80800000000000000
+      internalID: -8499724457451997699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Deltarune - Objects - Realistic Explosion-Photoroom_21
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 189
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00c4b152086be5530800000000000000
+      internalID: 3845711793315597312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_realistic_explosion_13
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 4
+        width: 71
+        height: 102
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7773a66eddacbe50800000000000000
+      internalID: 6826522305903163259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_realistic_explosion_14
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 4
+        width: 69
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6a18cffccd860790800000000000000
+      internalID: -7564202612518020500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Deltarune - Objects - Realistic Explosion-Photoroom_24
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 62
+        width: 21
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adf145aa238b6c8d0800000000000000
+      internalID: -2826369188382892070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_realistic_explosion_15
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 2
+        width: 69
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d6f5ea5bb3b351e0800000000000000
+      internalID: -2210225374843504936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_realistic_explosion_16
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 2
+        width: 69
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb391c81f9343caa0800000000000000
+      internalID: -6141991116209024068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Deltarune - Objects - Realistic Explosion-Photoroom_27
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 4
+        width: 97
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5477b5c87d7e63320800000000000000
+      internalID: 2537470353028642629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_realistic_explosion_17
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 2
+        width: 68
+        height: 102
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5c7ed53fb73e443fb88a26abf9d8e26
+      internalID: -1121635130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5b3df9786937640faaa365bd7a0dfcd2
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      PC _ Computer - Deltarune - Objects - Realistic Explosion-Photoroom_0: 443848108975279090
+      PC _ Computer - Deltarune - Objects - Realistic Explosion-Photoroom_1: 3993364102134796274
+      PC _ Computer - Deltarune - Objects - Realistic Explosion-Photoroom_15: -8409895945446303129
+      PC _ Computer - Deltarune - Objects - Realistic Explosion-Photoroom_17: -5586054126496157155
+      PC _ Computer - Deltarune - Objects - Realistic Explosion-Photoroom_19: -4413858701066094262
+      PC _ Computer - Deltarune - Objects - Realistic Explosion-Photoroom_2: -5491454956440933405
+      PC _ Computer - Deltarune - Objects - Realistic Explosion-Photoroom_21: 3845711793315597312
+      PC _ Computer - Deltarune - Objects - Realistic Explosion-Photoroom_24: -2826369188382892070
+      PC _ Computer - Deltarune - Objects - Realistic Explosion-Photoroom_27: 2537470353028642629
+      PC _ Computer - Deltarune - Objects - Realistic Explosion-Photoroom_3: 7835359294993147121
+      PC _ Computer - Deltarune - Objects - Realistic Explosion-Photoroom_5: 4323059042659786084
+      PC _ Computer - Deltarune - Objects - Realistic Explosion-Photoroom_9: 8759746190747210025
+      spr_realistic_explosion_1: -4309606388819844381
+      spr_realistic_explosion_10: 2173940448856835848
+      spr_realistic_explosion_11: 6845734251238533068
+      spr_realistic_explosion_12: -8499724457451997699
+      spr_realistic_explosion_13: 6826522305903163259
+      spr_realistic_explosion_14: -7564202612518020500
+      spr_realistic_explosion_15: -2210225374843504936
+      spr_realistic_explosion_16: -6141991116209024068
+      spr_realistic_explosion_17: -1121635130
+      spr_realistic_explosion_2: -3476162312530235770
+      spr_realistic_explosion_3: -5319539564333109768
+      spr_realistic_explosion_4: 5825701735073445743
+      spr_realistic_explosion_5: -4090320347156251523
+      spr_realistic_explosion_6: 1149163114844261681
+      spr_realistic_explosion_7: 4390183070974713314
+      spr_realistic_explosion_8: 7068349441732576854
+      spr_realistic_explosion_9: -4434275391945582475
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

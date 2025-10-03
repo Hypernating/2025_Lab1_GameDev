@@ -16,6 +16,8 @@ public class JumpOverGoomba : MonoBehaviour
     public Vector3 boxSize;
     public float maxDistance;
     public LayerMask layerMask;
+
+
     // Start is called before the first frame update
     void Start()
     {
@@ -59,7 +61,7 @@ public class JumpOverGoomba : MonoBehaviour
 
     private bool onGroundCheck()
     {
-        if (Physics2D.BoxCast(transform.position, boxSize, 0, -transform.right, maxDistance, layerMask))
+        if (Physics2D.BoxCast(transform.position, boxSize, 0, -transform.up, maxDistance, layerMask))
         {
             Debug.Log("on ground");
             return true;
