@@ -1,6 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.InputSystem; // ADD THIS LINE
 using TMPro;
 using UnityEditor.Build.Content;
 
@@ -11,42 +12,52 @@ public class PlayerMovement : MonoBehaviour
     private bool faceRightState = true;
     public float speed = 20;
     private Rigidbody2D marioBody;
-    public TextMeshProUGUI scoreText;
-    public GameObject enemies;
-    public JumpOverGoomba jumpOverGoomba;
     public GameManager gameManager;
     public Transform playerSpawnPoint;
     private Vector3 initialPosition;
     public Animator marioAnimator;
     public AudioSource marioAudio;
+    public AudioSource deathAudioSource;  // NEW: For death sound
     public AudioClip marioDeath;
     public float deathImpulse = 15;
     public Transform gameCamera;
+
     // state
     [System.NonSerialized]
     public bool alive = true;
+
+    // Movement variables
+    public float maxSpeed = 20;
+    public float upSpeed = 10;
+    private bool onGroundState = true;
+    private float currentMoveInput = 0f; // Store move input from Input System
+    private bool moving = false; // Track if Mario is currently moving
+    private bool jumpedState = false; // Track if Mario just jumped
+
+    int collisionLayerMask = (1 << 3) | (1 << 6) | (1 << 7);
+
     public void PlayDeathImpulse()
     {
         marioBody.AddForce(Vector2.up * deathImpulse, ForceMode2D.Impulse);
     }
+
     public void GameOverScene()
     {
         // stop time
         Time.timeScale = 0.0f;
         // set gameover scene
-        gameManager.GameOver(); // replace this with whichever way you triggered the game over screen for Checkoff 1
+        gameManager.GameOver();
     }
 
     public void RestartButtonCallback(int input)
     {
         Debug.Log("Restart!");
-        // reset everything
-        ResetGame();
-        // resume time
-        Time.timeScale = 1.0f;
+        // Call GameManager to handle restart
+        gameManager.RestartGame();
     }
 
-    public void ResetGame()
+    // Called by GameManager's gameRestart event
+    public void GameRestart()
     {
         // reset position
         if (playerSpawnPoint != null)
@@ -55,29 +66,28 @@ public class PlayerMovement : MonoBehaviour
         }
         else
         {
-            marioBody.transform.position = initialPosition;
+            marioBody.transform.position = new Vector3(-5.33f, -4.69f, 0.0f);
         }
+
         marioBody.linearVelocity = Vector2.zero;
+
         // reset sprite direction
         faceRightState = true;
         marioSprite.flipX = false;
-        // reset score
-        scoreText.text = "Score: 0";
-        // reset Goomba
-        foreach (Transform eachChild in enemies.transform)
-        {
-            eachChild.transform.localPosition = eachChild.GetComponent<EnemyMovement>().startPosition;
 
-        }
-        jumpOverGoomba.score = 0;
+        // reset animator
         marioAnimator.SetBool("onGround", true);
         marioAnimator.SetFloat("xSpeed", 0f);
-
-        // reset animation
         marioAnimator.SetTrigger("gameRestart");
-        alive = true;
-        gameCamera.position = new Vector3(0, 0, -10);
 
+        // reset state
+        alive = true;
+        moving = false;
+        jumpedState = false;
+
+        // reset camera position
+        if (gameCamera != null)
+            gameCamera.position = new Vector3(0, 0, -10);
     }
 
     // Start is called before the first frame update
@@ -95,36 +105,15 @@ public class PlayerMovement : MonoBehaviour
 
         // update animator state
         marioAnimator.SetBool("onGround", onGroundState);
-
     }
 
     // Update is called once per frame
     void Update()
     {
-        // toggle state
-        if ((Input.GetKeyDown("a") || Input.GetKeyDown("left")) && faceRightState)
-        {
-            faceRightState = false;
-            marioSprite.flipX = true;
-            if (marioBody.linearVelocity.x > 0.1f)
-                marioAnimator.SetTrigger("onSkid");
-        }
-
-        if ((Input.GetKeyDown("d") || Input.GetKeyDown("right")) && !faceRightState)
-        {
-            faceRightState = true;
-            marioSprite.flipX = false;
-            if (marioBody.linearVelocity.x < -0.1f)
-                marioAnimator.SetTrigger("onSkid");
-        }
-
+        // Update animation based on current speed
         marioAnimator.SetFloat("xSpeed", Mathf.Abs(marioBody.linearVelocity.x));
     }
 
-    public float maxSpeed = 20;
-    public float upSpeed = 10;
-    private bool onGroundState = true;
-    int collisionLayerMask = (1 << 3) | (1 << 6) | (1 << 7);
     void OnCollisionEnter2D(Collision2D col)
     {
         if (((collisionLayerMask & (1 << col.transform.gameObject.layer)) > 0) & !onGroundState)
@@ -138,32 +127,80 @@ public class PlayerMovement : MonoBehaviour
     // FixedUpdate may be called once per frame. See documentation for details.
     void FixedUpdate()
     {
-        if (alive)
+        if (alive && moving)
         {
-            float moveHorizontal = Input.GetAxisRaw("Horizontal");
+            Move(faceRightState == true ? 1 : -1);
+        }
+    }
 
-            if (Mathf.Abs(moveHorizontal) > 0)
-            {
-                Vector2 movement = new Vector2(moveHorizontal, 0);
-                // check if it doesn't go beyond maxSpeed
-                if (marioBody.linearVelocity.magnitude < maxSpeed)
-                    marioBody.AddForce(movement * speed);
-            }
+    // ========== REFACTORED METHODS ==========
 
-            // stop
-            if (Input.GetKeyUp("a") || Input.GetKeyUp("d"))
-            {
-                // stop
-                marioBody.linearVelocity = Vector2.zero;
-            }
+    // Method to flip Mario's sprite based on direction
+    void FlipMarioSprite(int value)
+    {
+        if (value == -1 && faceRightState)
+        {
+            faceRightState = false;
+            marioSprite.flipX = true;
+            if (marioBody.linearVelocity.x > 0.05f)
+                marioAnimator.SetTrigger("onSkid");
+        }
+        else if (value == 1 && !faceRightState)
+        {
+            faceRightState = true;
+            marioSprite.flipX = false;
+            if (marioBody.linearVelocity.x < -0.05f)
+                marioAnimator.SetTrigger("onSkid");
+        }
+    }
 
-            if ((Input.GetKeyDown("space") || Input.GetKeyDown("w")) && onGroundState)
-            {
-                marioBody.AddForce(Vector2.up * upSpeed, ForceMode2D.Impulse);
-                onGroundState = false;
-                // update animator state
-                marioAnimator.SetBool("onGround", onGroundState);
-            }
+    // Method to apply movement force
+    void Move(int value)
+    {
+        Vector2 movement = new Vector2(value, 0);
+        // check if it doesn't go beyond maxSpeed
+        if (marioBody.linearVelocity.magnitude < maxSpeed)
+            marioBody.AddForce(movement * speed);
+    }
+
+    // Public method to handle movement input (called by Input System)
+    public void MoveCheck(int value)
+    {
+        if (value == 0)
+        {
+            moving = false;
+            marioBody.linearVelocity = new Vector2(0, marioBody.linearVelocity.y);
+        }
+        else
+        {
+            FlipMarioSprite(value);
+            moving = true;
+        }
+    }
+
+    // Public method to handle jump (called by Input System)
+    public void Jump()
+    {
+        if (alive && onGroundState)
+        {
+            // jump
+            marioBody.AddForce(Vector2.up * upSpeed, ForceMode2D.Impulse);
+            onGroundState = false;
+            jumpedState = true;
+            // update animator state
+            marioAnimator.SetBool("onGround", onGroundState);
+            PlayJumpSound();
+        }
+    }
+
+    // Public method to handle jump hold (called by Input System)
+    public void JumpHold()
+    {
+        if (alive && jumpedState)
+        {
+            // jump higher
+            marioBody.AddForce(Vector2.up * upSpeed * 30, ForceMode2D.Force);
+            jumpedState = false;
         }
     }
 
@@ -171,18 +208,57 @@ public class PlayerMovement : MonoBehaviour
     {
         if (other.gameObject.CompareTag("Enemy") && alive)
         {
-            Debug.Log("Collided with goomba!");
-            marioAnimator.Play("sprite_ded");
-            marioAudio.PlayOneShot(marioDeath);
-            alive = false;
-            // Time.timeScale = 0.0f;
-            // gameManager.GameOver();
-        }
+            // Check if Mario is above the enemy (stomping)
+            // If Mario's bottom is above enemy's center, it's a stomp
+            bool isStomping = transform.position.y > other.transform.position.y + 0.3f;
 
+            if (!isStomping)
+            {
+                // Side collision - Mario dies
+                Debug.Log("Collided with goomba from the side!");
+                marioAnimator.Play("sprite_ded");
+                deathAudioSource.PlayOneShot(marioDeath);
+                alive = false;
+            }
+            // If stomping, GoombaStomper script will handle it
+        }
     }
+
     public void PlayJumpSound()
     {
         // play jump sound
         marioAudio.PlayOneShot(marioAudio.clip);
+    }
+
+    // ========== INPUT SYSTEM CALLBACKS ==========
+
+    // Called when Jump action is triggered (spacebar or W key)
+    public void OnJump()
+    {
+        Jump(); // Call the refactored method
+    }
+
+    // Called when Move action changes (A/D or Arrow keys)
+    public void OnMove(InputValue input)
+    {
+        if (!alive) return;
+
+        float moveValue = input.Get<float>(); // Returns -1, 0, or 1
+
+        if (moveValue != 0)
+        {
+            int direction = moveValue > 0 ? 1 : -1;
+            MoveCheck(direction); // Call the refactored method
+        }
+        else
+        {
+            MoveCheck(0); // Stop moving
+        }
+    }
+
+    // Optional: Called when Jump is held down (if you added a jumphold action)
+    public void OnJumphold(InputValue value)
+    {
+        JumpHold(); // Call the refactored method
     }
 }

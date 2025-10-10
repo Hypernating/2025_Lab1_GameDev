@@ -1,6 +1,5 @@
-using System.Collections;
-using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.Events;
 using UnityEngine.UI;
 using TMPro;
 
@@ -10,13 +9,16 @@ public class GameManager : MonoBehaviour
     public GameObject gameOverPanel;
     public TextMeshProUGUI gameOverText;
     public Button restartButton;
-    public Button quitButton; // Optional
+    public Button quitButton;
 
-    [Header("Game References")]
-    public PlayerMovement playerMovement;
-    public JumpOverGoomba jumpOverGoomba;
-    public GameObject enemies;
+    [Header("Events")]
+    public UnityEvent gameStart;
+    public UnityEvent gameRestart;
+    public UnityEvent<int> scoreChange;
+    public UnityEvent gameOver;
 
+    // Score is now stored in GameManager
+    private int score = 0;
     private bool gameIsOver = false;
 
     void Start()
@@ -28,49 +30,68 @@ public class GameManager : MonoBehaviour
         restartButton.onClick.AddListener(RestartGame);
         if (quitButton != null)
             quitButton.onClick.AddListener(QuitGame);
+
+        // Invoke game start event
+        gameStart.Invoke();
+        Time.timeScale = 1.0f;
     }
 
     public void GameOver()
     {
-        if (gameIsOver) return; // Prevent multiple calls
+        if (gameIsOver) return;
 
         gameIsOver = true;
-
-        // Stop the game
         Time.timeScale = 0f;
 
-        // Show Game Over screen
+        // Show Game Over screen with final score
         gameOverPanel.SetActive(true);
-        gameOverText.text = "GIT GUD\n\nFinal Score: " + jumpOverGoomba.score;
+        gameOverText.text = "GIT GUD\n\nFinal Score: " + score;
 
-        Debug.Log("Game Over! Final Score: " + jumpOverGoomba.score);
+        // Invoke game over event
+        gameOver.Invoke();
+
+        Debug.Log("Game Over! Final Score: " + score);
     }
 
     public void RestartGame()
     {
         gameIsOver = false;
-
-        // Hide Game Over screen
         gameOverPanel.SetActive(false);
 
-        // Resume time first
+        // Reset score
+        score = 0;
+        SetScore(score);
+
+        // Resume time
         Time.timeScale = 1f;
 
-        // Reset game state
-        playerMovement.ResetGame();
+        // Invoke game restart event
+        gameRestart.Invoke();
 
         Debug.Log("Game Restarted!");
+    }
+
+    // Method to increase score (will be called when stomping Goomba)
+    public void IncreaseScore(int increment)
+    {
+        score += increment;
+        SetScore(score);
+        Debug.Log("Score increased by " + increment + ". Total: " + score);
+    }
+
+    // Method to update score display
+    public void SetScore(int newScore)
+    {
+        scoreChange.Invoke(newScore);
     }
 
     public void QuitGame()
     {
         Debug.Log("Quitting Game...");
 
-        // In editor
 #if UNITY_EDITOR
         UnityEditor.EditorApplication.isPlaying = false;
 #else
-        // In build
         Application.Quit();
 #endif
     }
